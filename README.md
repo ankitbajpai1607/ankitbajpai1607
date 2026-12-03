@@ -32,10 +32,13 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🏠 [**roofing-whop-template**](https://github.com/ankitbajpai1607/roofing-whop-template) | Website template for roofing companies with checkout, card-on-file deposits, invoices, and lead capture. [Live demo](https://roofing-template-sr.whop.site) | TypeScript · Whop · Payments |
-| 🕉️ [**gita-saarthi**](https://github.com/ankitbajpai1607/gita-saarthi) | AI spiritual-guidance app based on the Bhagavad Gita. Bilingual (English + Hindi) answers with shlokas. | Expo · Supabase · LLMs |
-| 👶 [**sparsha**](https://github.com/ankitbajpai1607/sparsha) | Two-sided PWA to book verified local caregivers for baby massage. Built for a real society pilot. | TypeScript · PWA |
+| 🕉️ **gita-saarthi** 🔒 | AI spiritual-guidance app based on the Bhagavad Gita. Bilingual (English + Hindi) answers with shlokas. | Expo · Supabase · LLMs |
+| 👶 **sparsha** 🔒 | Two-sided PWA to book verified local caregivers for baby massage. Built for a real society pilot. | TypeScript · PWA |
 | 📐 [**math3d-teacher**](https://github.com/ankitbajpai1607/math3d-teacher) | Interactive 3D maths visualiser for teaching. [Live](https://ankitbajpai1607.github.io/math3d-teacher/) | HTML · JavaScript |
+| 🎨 [**goodera-frontend**](https://github.com/ankitbajpai1607/goodera-frontend) | Frontend build for the Goodera platform. | HTML · CSS · JavaScript |
 | 🧩 [**sudoku-solver**](https://github.com/ankitbajpai1607/sudoku-solver) | Sudoku solver with a backtracking algorithm. | JavaScript |
+
+<sub>🔒 = private repository (code available on request)</sub>
 
 ---
 
