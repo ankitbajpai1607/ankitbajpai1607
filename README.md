@@ -1,65 +1,72 @@
-<h1 align="center">Hi there, I'm Ankit Bajpai  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></h1>
-<h3 align="center">I'm a Student and Developer!!</h3>
-
-
-- 🔭 I’m currently working on **something cool 😉**
-
-- 🌱 I’m currently learning **Langchain**
-
-- 💬 Ask me about **anything related to JavaScript/React/Express/TypeScript/ReactNative/NEXT.JS**
-
-- 📫 How to reach me **ankitbajpai1607@gmail.com**
-
-- ⚡ Fun fact **I ❤️ 🐶s.**
-
-</br>
- 
-## 🛠 Interests/Skills
-
- </br>
- 
-<div align='center'>
-  
-  ![HTML](https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-  ![CSS](https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-  ![JavaScript](https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-  ![React](https://img.shields.io/badge/react%20-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=%2361DAFB)&nbsp;
-  ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?&style=for-the-badge&logo=redux&logoColor=white)&nbsp;
-  ![Node.js](https://img.shields.io/badge/node.js%20-%2343853D.svg?&style=for-the-badge&logo=node.js&logoColor=white)&nbsp;
-  ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-  
-</div> 
-</br>
-
-
-
-
-<!--## :construction_worker: Stats So Far 
-</br>
-<p align='center'>
- <a href="#"><img src="https://github-readme-stats.vercel.app/api?username=ankitbajpai1607&show_icons=true&count_private=true&theme=radical" width="500"></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B+I'm+Ankit+Bajpai;Full+Stack+Engineer+%40+Cuemath;TypeScript+%E2%80%A2+React+%E2%80%A2+Node+%E2%80%A2+AI+Agents;I+ship+products+end+to+end+%F0%9F%9A%80" alt="Typing intro" />
 </p>
-</br>-->
-
-## :coffee:  Let's Connect
- </br>
 
 <p align="center">
-	<a href="https:github.com/ankitbajpai1607">
-   <img src="https:img.icons8.com/nolan/50/github.png"/></a>
-	<a href="https://www.linkedin.com/in/ankitbajpai1607/">
-<img src="https://img.icons8.com/nolan/50/linkedin.png"/></a>
-	<a href="https://ankitbajpai.com/">
-   <img src="https://img.icons8.com/nolan/50/domain.png"/></a>
-	<a href="https://ankitbajpai1607.hashnode.dev/">
-    <img src="https://img.icons8.com/nolan/50/medium-new.png"/></a>
-	
+  <a href="https://ankitbajpai.com"><img src="https://img.shields.io/badge/Portfolio-ankitbajpai.com-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ankitbajpai1607/"><img src="https://img.shields.io/badge/LinkedIn-ankitbajpai1607-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/ankitbajpai1607"><img src="https://img.shields.io/badge/X-@ankitbajpai1607-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="https://ankitbajpai1607.hashnode.dev/"><img src="https://img.shields.io/badge/Blog-Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white" /></a>
+  <a href="mailto:ankitbajpai1607@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
+---
 
+### 🧑‍💻 About me
 
-![Ankit Bajpai](https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg)
+- 🏢 **Full Stack Engineer at [Cuemath](https://www.cuemath.com)** — I build the classroom, chat, and growth systems for students, parents, and teachers.
+- ⚙️ I work across the stack: **React / Next.js** frontends, **Node.js** services, **PostgreSQL**, and **AWS**.
+- 🤖 Lately I build **AI-powered products** — LLM agents, RAG, and Claude / LangChain workflows.
+- 📱 I also ship mobile apps with **React Native + Expo**.
+- 💬 Ask me about **JavaScript, TypeScript, system design, or shipping fast without breaking things.**
+- ⚡ Fun fact: I ❤️ 🐶s.
 
+---
 
+### 🚀 Featured projects
 
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 🏠 [**roofing-whop-template**](https://github.com/ankitbajpai1607/roofing-whop-template) | Website template for roofing companies with checkout, card-on-file deposits, invoices, and lead capture. [Live demo](https://roofing-template-sr.whop.site) | TypeScript · Whop · Payments |
+| 🕉️ [**gita-saarthi**](https://github.com/ankitbajpai1607/gita-saarthi) | AI spiritual-guidance app based on the Bhagavad Gita. Bilingual (English + Hindi) answers with shlokas. | Expo · Supabase · LLMs |
+| 👶 [**sparsha**](https://github.com/ankitbajpai1607/sparsha) | Two-sided PWA to book verified local caregivers for baby massage. Built for a real society pilot. | TypeScript · PWA |
+| 📐 [**math3d-teacher**](https://github.com/ankitbajpai1607/math3d-teacher) | Interactive 3D maths visualiser for teaching. [Live](https://ankitbajpai1607.github.io/math3d-teacher/) | HTML · JavaScript |
+| 🧩 [**sudoku-solver**](https://github.com/ankitbajpai1607/sudoku-solver) | Sudoku solver with a backtracking algorithm. | JavaScript |
 
+---
+
+### 🛠 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,redux&perline=8" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,aws,docker,git,githubactions&perline=8" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub activity
+
+> Most of my work happens in private company repositories, so the graph below includes private contributions.
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ankitbajpai1607&hide_border=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/output/github-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ankitbajpai1607&style=flat-square&color=0ea5e9&label=Profile+views" />
+</p>
