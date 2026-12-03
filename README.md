@@ -59,15 +59,6 @@
 
 ---
 
-### 🧊 Contributions in 3D
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/main/profile-3d-contrib/profile-night-rainbow.svg?v=3" />
-    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/main/profile-3d-contrib/profile-season-animate.svg?v=3" />
-  </picture>
-</p>
-
 ### 📊 GitHub activity
 
 > Most of my work happens in private company repositories, so the graph below includes private contributions.
