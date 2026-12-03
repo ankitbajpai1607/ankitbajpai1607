@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile-3d.yml", "scripts/strip-language-chart.py"]
+    paths: [".github/workflows/profile-3d.yml", "scripts/strip-side-charts.py"]
 
 permissions:
   contents: write
@@ -21,8 +21,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Remove language chart
-        run: python3 scripts/strip-language-chart.py profile-3d-contrib
+      - name: Remove language and radar charts
+        run: python3 scripts/strip-side-charts.py profile-3d-contrib
       - name: Commit
         run: |
           git config user.name github-actions
