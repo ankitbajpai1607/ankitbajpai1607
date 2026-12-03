@@ -1,4 +1,8 @@
 <p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:8b5cf6&height=220&section=header&text=Ankit%20Bajpai&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=20" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B+I'm+Ankit+Bajpai;Full+Stack+Engineer+%40+Cuemath;TypeScript+%E2%80%A2+React+%E2%80%A2+Node+%E2%80%A2+AI+Agents;I+ship+products+end+to+end+%F0%9F%9A%80" alt="Typing intro" />
 </p>
 
@@ -52,6 +56,15 @@
 
 ---
 
+### 🧊 Contributions in 3D
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/ankitbajpai1607/ankitbajpai1607/main/profile-3d-contrib/profile-gitblue.svg" />
+  </picture>
+</p>
+
 ### 📊 GitHub activity
 
 > Most of my work happens in private company repositories, so the graph below includes private contributions.
@@ -69,4 +82,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ankitbajpai1607&style=flat-square&color=0ea5e9&label=Profile+views" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:0ea5e9,100:0f172a&height=120&section=footer" />
 </p>
